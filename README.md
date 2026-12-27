@@ -6,7 +6,7 @@
 
 I build game-ready characters, props, and environments — and I also make web pages to show the work.
 
-[Portfolio](https://dragodar02.github.io/MySuperSite/)
+[Portfolio](https://3dartist.dev/)
 ·
 [3D works](https://github.com/Dragodar02/3d-works)
 ·
@@ -28,7 +28,7 @@ I build game-ready characters, props, and environments — and I also make web p
 
 ## Featured work
 
-A selection from [3d-works](https://github.com/Dragodar02/3d-works). More on my [portfolio](https://dragodar02.github.io/MySuperSite/).
+A selection from [3d-works](https://github.com/Dragodar02/3d-works). More on my [portfolio](https://3dartist.dev/).
 
 <p align="center">
   <a href="https://github.com/Dragodar02/3d-works">
@@ -86,7 +86,7 @@ A selection from [3d-works](https://github.com/Dragodar02/3d-works). More on my 
 
 ## Projects
 
-- **[Portfolio site](https://dragodar02.github.io/MySuperSite/)** — live site ([source](https://github.com/Dragodar02/MySuperSite))
+- **[Portfolio site](https://3dartist.dev/)** — live site ([source](https://github.com/Dragodar02/MySuperSite))
 - **[3d-works](https://github.com/Dragodar02/3d-works)** — Blender scenes, renders, and turntables
 - **[CyberiadaMainGame](https://github.com/KUL-of-Duty/CyberiadaMainGame)** — KUL team game for Cyberiada 2025/2026
 - **[GameJam26032026](https://github.com/KUL-of-Duty/GameJam26032026)** — KUL-of-Duty game jam project
